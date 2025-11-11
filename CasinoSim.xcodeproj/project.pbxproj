@@ -29,15 +29,32 @@
 		867FF25E2EC1268B0049D134 /* CasinoSimUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CasinoSimUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		867FF2762EC1272B0049D134 /* Exceptions for "CasinoSim" folder in "CasinoSim" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				CasinoSimTests/CasinoSimTests.swift,
+				Info.plist,
+			);
+			target = 867FF2432EC126890049D134 /* CasinoSim */;
+		};
+		867FF2F22EC132A00049D134 /* Exceptions for "CasinoSim" folder in "CasinoSimTests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				CasinoSimTests/CasinoSimTests.swift,
+			);
+			target = 867FF2532EC1268B0049D134 /* CasinoSimTests */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		867FF2462EC126890049D134 /* CasinoSim */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				867FF2762EC1272B0049D134 /* Exceptions for "CasinoSim" folder in "CasinoSim" target */,
+				867FF2F22EC132A00049D134 /* Exceptions for "CasinoSim" folder in "CasinoSimTests" target */,
+			);
 			path = CasinoSim;
-			sourceTree = "<group>";
-		};
-		867FF2572EC1268B0049D134 /* CasinoSimTests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = CasinoSimTests;
 			sourceTree = "<group>";
 		};
 		867FF2612EC1268B0049D134 /* CasinoSimUITests */ = {
@@ -76,7 +93,6 @@
 			isa = PBXGroup;
 			children = (
 				867FF2462EC126890049D134 /* CasinoSim */,
-				867FF2572EC1268B0049D134 /* CasinoSimTests */,
 				867FF2612EC1268B0049D134 /* CasinoSimUITests */,
 				867FF2452EC126890049D134 /* Products */,
 			);
@@ -129,9 +145,6 @@
 			);
 			dependencies = (
 				867FF2562EC1268B0049D134 /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				867FF2572EC1268B0049D134 /* CasinoSimTests */,
 			);
 			name = CasinoSimTests;
 			packageProductDependencies = (
@@ -398,11 +411,14 @@
 				DEVELOPMENT_ASSET_PATHS = "\"CasinoSim/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = CasinoSim/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIRequiresFullScreen = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -410,6 +426,10 @@
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.app.CasinoSim;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -426,11 +446,14 @@
 				DEVELOPMENT_ASSET_PATHS = "\"CasinoSim/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = CasinoSim/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIRequiresFullScreen = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -438,6 +461,10 @@
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.app.CasinoSim;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
